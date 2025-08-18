@@ -47,7 +47,7 @@ const Navigation = () => {
                 rel="noopener noreferrer"
                 className="btn-accent text-sm"
               >
-                Order WhatsApp
+                WhatsApp
               </a>
             </div>
 
@@ -82,7 +82,7 @@ const Navigation = () => {
                 className="block btn-accent text-sm text-center"
                 onClick={() => setIsOpen(false)}
               >
-                Order WhatsApp
+                WhatsApp
               </a>
             </div>
           </div>

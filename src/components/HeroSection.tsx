@@ -1,4 +1,5 @@
 import heroImage from "@/assets/hero-sprouts.jpg";
+import heroTextImage from "@/assets/hero-text-image.jpg";
 
 const HeroSection = () => {
   return (
@@ -10,37 +11,42 @@ const HeroSection = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Text Content */}
           <div className="space-y-8 animate-slide-up">
-            <div className="space-y-6">
-              <h1 className="text-5xl lg:text-7xl font-playfair font-bold text-foreground leading-tight">
-                Fresh.
-                <br />
-                <span className="text-primary">Healthy.</span>
-                <br />
-                <span className="bg-gradient-accent bg-clip-text text-transparent">
-                  Delicious
-                </span>
-                <br />
-                Sprouts.
-              </h1>
-              <p className="text-xl text-muted-foreground font-inter leading-relaxed">
-                Elevate your health with our premium sprout-based dishes.
-                Each bowl is crafted with care, combining fresh sprouts with
-                nature's finest ingredients.
-              </p>
+            <div className="grid lg:grid-cols-2 gap-8 items-center">
+              <div className="space-y-6">
+                <h1 className="text-5xl lg:text-7xl font-playfair font-bold text-foreground leading-tight">
+                  Fresh.
+                  <br />
+                  <span className="text-primary">Healthy.</span>
+                  <br />
+                  <span className="bg-gradient-accent bg-clip-text text-transparent">
+                    Delicious
+                  </span>
+                  <br />
+                  Sprouts.
+                </h1>
+                <p className="text-xl text-muted-foreground font-inter leading-relaxed">
+                  Elevate your health with our premium sprout-based dishes.
+                  Each bowl is crafted with care, combining fresh sprouts with
+                  nature's finest ingredients.
+                </p>
+              </div>
+              
+              {/* Text Side Image */}
+              <div className="relative">
+                <div className="premium-card p-4 animate-float">
+                  <img
+                    src={heroTextImage}
+                    alt="Fresh sprout bowl showcasing our healthy ingredients"
+                    className="w-full h-auto rounded-lg shadow-strong"
+                  />
+                </div>
+              </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <button className="btn-hero">
                 Explore Our Menu
               </button>
-              <a
-                href="https://wa.me/917022076781"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-accent"
-              >
-                Order Now
-              </a>
             </div>
 
             {/* Stats */}
